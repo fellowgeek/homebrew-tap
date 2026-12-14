@@ -1,6 +1,6 @@
 cask "lowkey" do
-  version "1.0"
-  sha256 "d0acf847504847f7a9af727d7b0bd1046309044249a15054a9c7ecf554712a9d"
+  version "1.1"
+  sha256 "9c0e0cd61f20f4ea31bcf5b5effb787ac0f487f20de0ac899194402b04d0fc11"
 
   url "https://github.com/fellowgeek/lowkey/releases/download/v#{version}/lowkey.dmg"
   name "LowKey"
